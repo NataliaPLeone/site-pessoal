@@ -15,6 +15,7 @@
   --sh-jsxliterals: #6266d1;
   --sh-property: #e25a1c;
   --sh-entity: #e25a1c;
+  --var-dracula-bg:##282a36;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -31,6 +32,7 @@
 
 html {
   min-width: 360px;
+  background-color: #282a36;
 }
 
 .prose .anchor {
